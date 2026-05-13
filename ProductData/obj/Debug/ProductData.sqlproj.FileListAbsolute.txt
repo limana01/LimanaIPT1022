@@ -1,0 +1,20 @@
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\bin\Debug\ProductData.dacpac
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\bin\Debug\ProductData.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\bin\Debug\ProductData.pdb
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\ProductData.sqlproj.AssemblyReference.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\Model.xml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\refactor.xml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\postdeploy.sql
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\predeploy.sql
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\ProductData.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\ProductData\obj\Debug\ProductData.pdb
+C:\limanaclone1\ProductData\bin\Debug\ProductData.dacpac
+C:\limanaclone1\ProductData\bin\Debug\ProductData.dll
+C:\limanaclone1\ProductData\bin\Debug\ProductData.pdb
+C:\limanaclone1\ProductData\obj\Debug\ProductData.sqlproj.AssemblyReference.cache
+C:\limanaclone1\ProductData\obj\Debug\Model.xml
+C:\limanaclone1\ProductData\obj\Debug\refactor.xml
+C:\limanaclone1\ProductData\obj\Debug\postdeploy.sql
+C:\limanaclone1\ProductData\obj\Debug\predeploy.sql
+C:\limanaclone1\ProductData\obj\Debug\ProductData.dll
+C:\limanaclone1\ProductData\obj\Debug\ProductData.pdb

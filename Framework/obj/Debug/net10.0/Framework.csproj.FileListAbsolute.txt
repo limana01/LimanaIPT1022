@@ -1,0 +1,16 @@
+C:\limanaclone1\Framework\bin\Debug\net10.0\Framework.deps.json
+C:\limanaclone1\Framework\bin\Debug\net10.0\Framework.dll
+C:\limanaclone1\Framework\bin\Debug\net10.0\Framework.pdb
+C:\limanaclone1\Framework\bin\Debug\net10.0\Domain.dll
+C:\limanaclone1\Framework\bin\Debug\net10.0\Domain.pdb
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.csproj.AssemblyReference.cache
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.GeneratedMSBuildEditorConfig.editorconfig
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.AssemblyInfoInputs.cache
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.AssemblyInfo.cs
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.csproj.CoreCompileInputs.cache
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.sourcelink.json
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.csproj.Up2Date
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.dll
+C:\limanaclone1\Framework\obj\Debug\net10.0\refint\Framework.dll
+C:\limanaclone1\Framework\obj\Debug\net10.0\Framework.pdb
+C:\limanaclone1\Framework\obj\Debug\net10.0\ref\Framework.dll

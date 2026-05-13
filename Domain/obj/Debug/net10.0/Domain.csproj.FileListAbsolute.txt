@@ -1,0 +1,12 @@
+C:\limanaclone1\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\limanaclone1\Domain\bin\Debug\net10.0\Domain.dll
+C:\limanaclone1\Domain\bin\Debug\net10.0\Domain.pdb
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.dll
+C:\limanaclone1\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\limanaclone1\Domain\obj\Debug\net10.0\Domain.pdb
+C:\limanaclone1\Domain\obj\Debug\net10.0\ref\Domain.dll

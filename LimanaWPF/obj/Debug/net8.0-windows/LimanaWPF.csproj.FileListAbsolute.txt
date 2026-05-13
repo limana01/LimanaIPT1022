@@ -1,0 +1,139 @@
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.exe
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.deps.json
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.runtimeconfig.json
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.pdb
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Dapper.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Domain.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Framework.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Domain.pdb
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\Framework.pdb
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.AssemblyReference.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\AddProductView.baml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\HomeView.baml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\AddProductView.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\HomeView.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\MainView.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\App.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF_MarkupCompile.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF_MarkupCompile.lref
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\MainWindow.baml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\Views\MainView.baml
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.g.resources
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.AssemblyInfoInputs.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.AssemblyInfo.cs
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.CoreCompileInputs.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.Up2Date
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\refint\LimanaWPF.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.pdb
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.genruntimeconfig.cache
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\obj\Debug\net8.0-windows\ref\LimanaWPF.dll
+D:\Macaya-Sajor-BILLTIX Project\LimanaProduct\LimanaWPF\bin\Debug\net8.0-windows\appsettings.json
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.exe
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\appsettings.json
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.deps.json
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.runtimeconfig.json
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\LimanaWPF.pdb
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Dapper.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Domain.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Framework.dll
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Domain.pdb
+C:\limanaclone1\LimanaWPF\bin\Debug\net8.0-windows\Framework.pdb
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.AssemblyReference.cache
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\AddProductView.baml
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\HomeView.baml
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\AddProductView.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\HomeView.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\MainView.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF_MarkupCompile.cache
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF_MarkupCompile.lref
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\MainWindow.baml
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\Views\MainView.baml
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.g.resources
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.AssemblyInfoInputs.cache
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.AssemblyInfo.cs
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.CoreCompileInputs.cache
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.sourcelink.json
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.csproj.Up2Date
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.dll
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\refint\LimanaWPF.dll
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.pdb
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\LimanaWPF.genruntimeconfig.cache
+C:\limanaclone1\LimanaWPF\obj\Debug\net8.0-windows\ref\LimanaWPF.dll

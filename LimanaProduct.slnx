@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Framework/Framework.csproj" />
+  <Project Path="LimanaWebApp/LimanaWebApp.csproj" />
+  <Project Path="LimanaWPF/LimanaWPF.csproj" />
+  <Project Path="ProductData/ProductData.sqlproj" Id="6dd39b37-ce51-4d24-9cfd-01274de8f90c">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
